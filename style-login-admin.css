@@ -1,0 +1,87 @@
+body {
+  background-color: #f2f2f2; /* gris bien clarito */
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  flex-direction: column; /* apila los hijos verticalmente */
+  align-items: center;    /* centra horizontalmente la columna */
+  min-height: 100vh;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container-login {
+  background: white;
+  max-width: 350px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.container-login h2 {
+  margin-bottom: 20px;
+  color: #910404;
+}
+
+/* Formulario */
+.form-login input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-login button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #aa1906;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-login button:hover {
+  background: #bb0606;
+}
+
+/* Pie de página */
+footer {
+  background: #af3424;
+  color: white;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  width: 100%;
+  margin-top: auto;   /* empuja el footer al fondo */
+  box-sizing: border-box;
+  min-height: 64px;
+}
+
+/* Elementos internos del footer */
+footer .mapa {
+  width: 40px;
+  height: 50px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer .separador {
+  color: white;
+  font-size: 20px;
+}
+
+footer .empresa {
+  font-size: 14px;
+}

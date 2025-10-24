@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cargar Notas | Soluciones EduTech</title>
+  <link rel="stylesheet" href="style-cargar-notas-alumnado.css" />
+</head>
+
+<body>
+  <div class="contenedor">
+    <h1>Cargar Notas</h1>
+
+    <form id="formNotas">
+      <label>Nombre del alumno:</label>
+      <input type="text" id="nombre_alumno" required>
+
+      <label>Materia:</label>
+      <input type="text" id="materia" required>
+
+      <h2>1° Cuatrimestre</h2>
+      <label>Nota 1:</label>
+      <input type="number" id="nota1" step="0.01">
+
+      <label>Nota 2:</label>
+      <input type="number" id="nota2" step="0.01">
+
+      <label>Nota Final:</label>
+      <input type="number" id="nota_final" step="0.01">
+
+      <h2>2° Cuatrimestre</h2>
+      <label>Nota 1:</label>
+      <input type="number" id="nota1_cuatr" step="0.01">
+
+      <label>Nota 2:</label>
+      <input type="number" id="nota2_cuatr" step="0.01">
+
+      <label>Nota Final:</label>
+      <input type="number" id="nota_final_cuatr" step="0.01">
+
+      <button type="submit" class="btn-rojo">Guardar Nota</button>
+    </form>
+  </div>
+
+  <footer>
+    <a href="https://maps.app.goo.gl/GvUEbvUuYdZVJcZe9" target="_blank">
+      <img src="mapa.png" alt="Ver ubicación" class="mapa">
+    </a>
+    <p class="separador">|</p>
+    <p class="empresa">Soluciones EduTech © 2025</p>
+  </footer>
+
+  <script>
+    document.getElementById("formNotas").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      const datos = {
+        nombre_alumno: document.getElementById("nombre_alumno").value,
+        materia: document.getElementById("materia").value,
+        nota1: document.getElementById("nota1").value,
+        nota2: document.getElementById("nota2").value,
+        nota_final: document.getElementById("nota_final").value,
+        nota1_cuatr: document.getElementById("nota1_cuatr").value,
+        nota2_cuatr: document.getElementById("nota2_cuatr").value,
+        nota_final_cuatr: document.getElementById("nota_final_cuatr").value,
+      };
+
+      try {
+        const res = await fetch("http://localhost:3001/api/notas/cargar-notas", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(datos),
+        });
+
+        const json = await res.json();
+
+        if (res.ok) {
+          // redirige a otra página solo si fue exitoso
+          window.location.href = "nota-cargada.html";
+        } else {
+          alert(json.message || "Error al cargar la nota");
+        }
+      } catch (err) {
+        console.error("Error al enviar datos:", err);
+        alert("Error al conectar con el servidor");
+      }
+    });
+  </script>
+</body>
+</html>

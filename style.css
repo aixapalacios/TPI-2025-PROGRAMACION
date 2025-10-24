@@ -1,0 +1,310 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4fb;
+  color: #333;
+}
+
+/* Cabecera */
+header {
+  background-color: #960202;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+header .logo {
+  width: 400px;
+  display: block;
+  margin: 0 auto;
+}
+
+header h1 {
+  margin: 10px 0;
+}
+
+header p {
+  font-size: 14px;
+}
+
+/* Botón principal */
+#btnIngresar {
+  display: block;
+  margin: 5px ;
+  padding: 10px 20px;
+  background: #a54740;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btnIngresar:hover {
+  background: #b30c00b2;
+}
+
+/* Info colegio */
+.info-colegio, .ventajas {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.info-colegio h2, .ventajas h2 {
+  color: #660000;
+}
+
+.info-colegio img, .ventajas img {
+  display: block;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  background: #af3424;
+  color: white;
+  padding: 15px;
+  display: flex;          /* pone los elementos en fila */
+  justify-content: center; /* centra todo en el footer */
+  align-items: center;     /* alinea verticalmente */
+  gap: 15px;              /* espacio entre elementos */
+}
+
+footer .mapa {
+  width: 40px;   /* mapa pequeño */
+  height: 50px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer .separador {
+  color: white;
+  font-size: 20px;
+}
+
+footer .empresa {
+  font-size: 14px;
+}
+/* Fondo con burbujas */
+body {
+  background-color: #f2f2f2;
+  background-size: 40px 40px;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* Caja central */
+.container-roles {
+  background: white;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.container-roles h2 {
+  margin-bottom: 20px;
+  color: #8b1209;
+}
+
+/* Cada rol */
+.rol {
+  margin: 20px 0;
+}
+
+.rol p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* Botones */
+.btnRol {
+  display: inline-block;
+  margin: 5px;
+  padding: 10px 20px;
+  background: #a31212;
+  color: white;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btnRol:hover {
+  background: #a11616;
+}
+
+/* Footer */
+footer {
+  background: #9e2323;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+footer .mapa {
+  width: 30px;
+  vertical-align: middle;
+  margin-right: 15px;
+}
+
+footer .empresa {
+  font-size: 14px;
+}
+/* Fondo con burbujas */
+body {
+  background-color: #f2f2f2;
+  background-size: 40px 40px;
+  font-family: Arial, sans-serif;
+}
+
+/* Caja de login */
+.container-login {
+  background: white;
+  max-width: 350px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.container-login h2 {
+  margin-bottom: 20px;
+  color: #910404;
+}
+
+/* Formulario */
+.form-login input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-login button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #aa1906;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-login button:hover {
+  background: #bb0606;
+}
+
+/* Footer con mapa */
+footer {
+  background: #961313;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+footer .mapa {
+  width: 30px;
+  vertical-align: middle;
+  margin-right: 10px;
+}
+
+footer .empresa {
+  font-size: 14px;
+}
+/* Fondo con puntitos igual que el login */
+body.fondo {
+  background: radial-gradient(circle, #f07474 10%, transparent 11%);
+  background-size: 30px 30px;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Caja central */
+.contenedor-admin {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.contenedor-admin h2 {
+  margin-bottom: 25px;
+  color: #b81111;
+}
+
+/* Botones de acción */
+.acciones-admin {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.btn-admin {
+  background-color: #961f1b;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-admin:hover {
+  background-color: #81291e;
+}
+
+/* Footer */
+footer {
+  background: #af3424;
+  color: white;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  width: 100%;
+  margin-top: auto;   /* empuja el footer al fondo */
+  box-sizing: border-box;
+  min-height: 64px;
+}
+
+/* Elementos internos del footer */
+footer .mapa {
+  width: 40px;
+  height: 50px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer .separador {
+  color: white;
+  font-size: 20px;
+}
+
+footer .empresa {
+  font-size: 14px;
+}

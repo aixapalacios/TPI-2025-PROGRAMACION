@@ -1,0 +1,87 @@
+body {
+  background-color: #f2f2f2; /* gris bien clarito */
+  font-family: Arial, sans-serif;
+
+  display: flex;
+  flex-direction: column; /* apila los hijos verticalmente */
+  align-items: center;    /* centra horizontalmente la columna */
+  min-height: 100vh;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+.contenedor {
+  width: 400px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.contenedor h2 {
+  color: #a51e1e;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input {
+  width: 90%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+.btn-cargar {
+  background-color: #cc1313;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.btn-cargar:hover {
+  background-color: #cc1313;
+}
+
+footer {
+  background: #af3424;
+  color: white;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+
+  width: 100%;
+  margin-top: auto;   /* empuja el footer al fondo */
+  box-sizing: border-box;
+  min-height: 64px;
+}
+
+/* Elementos internos del footer */
+footer .mapa {
+  width: 40px;
+  height: 50px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer .separador {
+  color: white;
+  font-size: 20px;
+}
+
+footer .empresa {
+  font-size: 14px;
+}

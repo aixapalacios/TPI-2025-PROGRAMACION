@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cargar Notas</title>
+  <link rel="stylesheet" href="style-cargar-notas.css" />
+</head>
+<body>
+  <div class="contenedor">
+    <h1>Cargar Notas</h1>
+
+    <form id="formNotas">
+      <label>Nombre del alumno:</label>
+      <input type="text" id="nombre_alumno" required>
+
+      <label>Materia:</label>
+      <input type="text" id="materia" required>
+
+      <label>1° Cuatr. - Nota 1:</label>
+      <input type="number" id="nota1" step="0.01">
+
+      <label>1° Cuatr. - Nota 2:</label>
+      <input type="number" id="nota2" step="0.01">
+
+      <label>1° Cuatr. - Nota Final:</label>
+      <input type="number" id="nota_final" step="0.01">
+
+      <label>2° Cuatr. - Nota 1:</label>
+      <input type="number" id="nota1_cuatr" step="0.01">
+
+      <label>2° Cuatr. - Nota 2:</label>
+      <input type="number" id="nota2_cuatr" step="0.01">
+
+      <label>2° Cuatr. - Nota Final:</label>
+      <input type="number" id="nota_final_cuatr" step="0.01">
+
+      <button type="submit" class="btn-rojo">Guardar Nota</button>
+    </form>
+  </div>
+
+  <footer>
+    <a href="https://maps.app.goo.gl/GvUEbvUuYdZVJcZe9" target="_blank">
+      <img src="mapa.png" alt="Ver ubicación" class="mapa">
+    </a>
+    <p class="separador">|</p>
+    <p class="empresa">Soluciones EduTech © 2025</p>
+  </footer>
+
+  <script src="cargar-notas.js"></script>
+</body>
+</html>
